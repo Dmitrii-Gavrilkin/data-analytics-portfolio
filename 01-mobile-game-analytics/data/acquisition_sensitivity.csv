@@ -1,0 +1,3 @@
+cohort,cnt_sessions,long_sessions,long_sessions_pct,avg_minutes,filtered_avg_minutes,median_minutes
+Ноябрь - декабрь 2022,"1,276",74,5.8,217.14,89.15,80
+Остальные когорты,"18,081",408,2.26,177.07,130.96,135
