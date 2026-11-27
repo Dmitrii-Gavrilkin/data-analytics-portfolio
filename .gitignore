@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Tableau temporary files
+*.twbr
+.~*
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
